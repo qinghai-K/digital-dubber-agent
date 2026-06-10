@@ -1,0 +1,5 @@
+streamlit>=1.35.0
+edge-tts>=6.1.12
+openai>=1.40.0
+imageio-ffmpeg>=0.5.1
+requests>=2.31.0
